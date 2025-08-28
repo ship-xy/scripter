@@ -1,0 +1,1 @@
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=2000&pause=0000&color=C3C3C3&center=true&vCenter=true&multiline=true&width=435&height=71&lines=An+AI+Powered+Script+Writing+;Tool+for+YouTube)](https://git.io/typing-svg)
